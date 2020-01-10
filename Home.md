@@ -3,7 +3,9 @@
 * Name: Yuexin Yu
 * Github Handle: student_MichelleMengzhi
 * Link to course Repo: [the link](https://github.com/bcb420-2020/student_MichelleMengzhi)
+* [Course github link](https://github.com/bcb420-2020/General_Course_Info/wiki)
 
 ## Journal Entries
-* [Journal Entry 1](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Journal-Entry-1) 
+* [Week 1](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Journal-Entry-1) 
+* [Plagiarism]()
 
