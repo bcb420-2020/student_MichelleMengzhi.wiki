@@ -1,0 +1,51 @@
+; Objective
+* Construct a journal about this unit
+* Learn the "Full Disclosure Policy" for attribution in BCH411 and how to avoid plagiarism   
+; Time-estimation
+* Estimated duration: 30 mins
+* Actual duration: 15 mins
+* January 10th, 2020 (EDT)
+
+'''Notes'''
+* Full Disclosure Policy: If it is not your own, new idea, it has a source. All sources must be referenced.
+* How to reference 
+: Embed citations in the flow of the narrative in '''journal'''
+:: e.g. ''"inspired by...", "based on...", "according to...", "following...", "see also..."''
+:  Use <tt><ref>text</ref></tt> in '''Wiki pages'''
+:  Put citation into the code in a comment in '''R code'''
+* Tips:
+::# references must be the original source 
+::# <u>a link to the post</u> and <u>the name of the author</u> must be referenced for copied code. 
+::# APA citation format
+* When and what to reference
+: Reused example code, code contributed from classmates, and any other nonoriginal code must be cited
+: Note that ''without need for acknowledgment'' does not mean you can be the author
+: Also note that the code submitted previously in other courses should also be cited. 
+{{Smallvspace}}
+'''Result'''
+* ''"A procedure in the methods section of a journal article"''
+: Example
+:: L.E.Jones, & P.A.Thrower.(1991).Influence of Boron on Carbon Fiber Microstructure, Physical Properties, And Oxidation Behavior. ''Carbon, 29(2)'', 251-269 
+: Model
+:: Authors' Names.(Year).Title. ''Journal's name, Volume number, (Number)'', Page
+* ''"A piece of code you found in a StackOverflow article"''
+: Example
+<source lang = "R">
+doEverythingOften <- function(x) {
+# Posted by Esteis on https://stackoverflow.com/questions/4131338/is-it-possible-to-have-a-multi-line-comments-in-r
+     "if (x %in% 1:9) {
+          doTenEverythings()
+     }"
+     doEverythingOnce()
+     ...
+     return(list(
+         everythingDone = TRUE, 
+         howOftenDone = 1
+     ))
+}
+</source>
+:: Posted by '''Esteis''' on https://stackoverflow.com/questions/4131338/is-it-possible-to-have-a-multi-line-comments-in-r
+{{Smallvspace}}
+'''Conclusion'''
+* Remember to cite with APA format
+* If not sure, ask for advice
