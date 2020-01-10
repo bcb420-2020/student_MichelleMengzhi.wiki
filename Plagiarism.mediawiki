@@ -2,8 +2,6 @@
 * Construct a journal about this unit
 * Learn the "Full Disclosure Policy" for attribution in BCH411 and how to avoid plagiarism   
 ; Time-estimation
-* Estimated duration: 30 mins
-* Actual duration: 15 mins
 * January 10th, 2020 (EDT)
 
 '''Notes'''
