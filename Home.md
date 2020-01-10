@@ -7,5 +7,3 @@
 ## Journal Entries
 * [Journal Entry 1](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Journal-Entry-1) 
 
-
-{{CC-BY}}
