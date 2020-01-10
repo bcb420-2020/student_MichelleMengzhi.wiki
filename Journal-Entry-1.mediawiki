@@ -3,7 +3,40 @@
 == Process ==
 * Set up student wiki page in my repo
 * The course journal is created
+* Plagiarism journal 
 * Download and install docker
+:: The problem I met and solution:
+::: Docker need my windows to be windows 10 pro while my windows version is windows 10 pro.
+::: Installed in Ubuntu but still does not work
+::: Install [https://github.com/docker/toolbox/releases docker toolbox] which fits my windows version
+::: The docker quickstart terminal crash once it is open
+::: Checked its property, found that the bash.exe in git is linked to the quickstart terminal
+::: Follow the [https://docker-curriculum.com/#hello-world docker tutorial]
+::: Create a new image and container from BCB420 Dockerfile
+:::: To create a new image, should have a Dockerfile first
+::::: Here, use [https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile Dockerfile from example], and store it in ./Document/BCB420/Week1
+:::: Then use commend <code>docker build -t 420 .</code> which names the new created image as 420 
+:::: Check if the image is successfully created by <code>docker images</code> and the result is:
+<source lang = "R">
+$ docker images
+REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+bioconductor/release_core2   latest              e95f4a016b4c        10 days ago         2.12GB
+busybox                      latest              6d5fcfe5ff17        2 weeks ago         1.22MB
+ubuntu                       latest              549b9b86cb8d        3 weeks ago         64.2MB
+bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB
+hello-world                  latest              fce289e99eb9        12 months ago       1.84kB
+prakhar1989/static-site      latest              f01030e1dcf3        4 years ago         134MB
+</source>
+:::: Use <code>docker contasiner create --name bcb420 bioconductor/release_core2</code>, then <code>docker ps -a</code>, and the result is:
+<source lang = "R">
+$ docker ps -a
+CONTAINER ID        IMAGE                        COMMAND             CREATED             STATUS              PORTS                           NAMES
+852a54b76910        bioconductor/release_core2   "/init"             4 seconds ago       Created                                             bcb420
+95ff3827d4f5        prakhar1989/static-site      "./wrapper.sh"      2 hours ago         Up 2 hours          443/tcp, 0.0.0.0:8888->80/tcp   relaxed_gates
+17b77fc45ab3        prakhar1989/static-site      "./wrapper.sh"      2 hours ago         Up 2 hours          80/tcp, 443/tcp                 frosty_meninsky
+95231cc667a8        ubuntu                       "bash"              2 hours ago         Up 2 hours                                          hardcore_matsumoto
+</source>
+:::: The image is successfully created.
 
 
 {{CC-BY}}
