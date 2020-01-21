@@ -1,1 +1,14 @@
-=Week2=
+=Task for week2=
+* Prepare for quiz
+:: Go over the [https://bcb420-2020.github.io/Bioinfo_Basics/ bioinformatics basics]
+
+==Ch 3 Storing data==
+* A protein data model can be an entity-relationship diagram. 
+:: It includes  protein, taxonomy and feature annotations
+* <source lang = "r">
+philDB <- list()
+# a data frame called x
+philDB[["person"]] <- x
+philDB$person$name[1]
+# now the dataframe x is stored into philDB list under the person element
+</source>
