@@ -8,4 +8,5 @@
 ## Journal Entries
 * [Week 1](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Journal-Entry-1) 
 * [Plagiarism](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Plagiarism)
+* [Week2](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Week2)
 
