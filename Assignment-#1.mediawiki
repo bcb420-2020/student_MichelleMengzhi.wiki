@@ -1,0 +1,6 @@
+=Assignment 1 Journal=
+: [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment #1]
+== Progress of Assignment #1==
+=== Selection of database ===
+* Go to [https://www.ncbi.nlm.nih.gov/geo/ GEO] -> '''DataSets''' in Browse Content
+* Find a dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64744 GSE64744] which is RNA, has raw data available in SRA, has processed data available ib series record, and public on 2018.
