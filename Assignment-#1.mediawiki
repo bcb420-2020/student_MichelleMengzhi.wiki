@@ -1,6 +1,21 @@
 =Assignment 1 Journal=
 : [https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231 Assignment #1]
-== Progress of Assignment #1==
-=== Selection of database ===
+==Progress of Assignment #1==
+===Selection of data===
 * Go to [https://www.ncbi.nlm.nih.gov/geo/ GEO] -> '''DataSets''' in Browse Content
-* Find a dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64744 GSE64744] which is RNA, has raw data available in SRA, has processed data available ib series record, and public on 2018.
+* Find a dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75168 GSE75168] which is RNA, has raw data available in SRA, has processed data available on series record, and public on 2016.
+===Information about platform ===
+:'''Platform title''' : Illumina HiSeq 1500 (Homo sapiens)
+:'''Submission data''' : May 28 2015
+:'''Last update data''' : Mar 26 2019
+:'''Organims''' : Homo sapiens
+:'''Number of GEO datasets that use this techology''' : 2926
+:'''Number of GEO samples that use this technology''' : 132385
+===Get the expression data===
+: Use function <code>getGEOSuppFiles('<series>')</code> and stores it into a data frame by <code>read.delim()</code>
+===Clean the data===
+<source lang = r>
+ # Get number of genes that we have measurment for
+dim(ct_exp)
+ #[1] 20575    10
+</source>
