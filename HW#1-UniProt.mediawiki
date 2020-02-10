@@ -1,0 +1,31 @@
+====What sort of data is it? What sort of information does it offer us?====
+* The '''Uni'''versal '''Prot'''ein Resource [https://www.uniprot.org/help/about (UniProt)] is a comprehensive protein sequence resource and annotation data. There are many entries being derived from genome sequencing projects. Its database consists of [https://www.uniprot.org/help/uniprotkb '''UniProt''' '''K'''nowledge'''b'''ase], which is the collection of functional information on proteins, with accurate, consistent and rich annotation, [https://www.uniprot.org/help/uniref '''Uni'''Prot '''Ref'''erence Clusters], which provides clustered sets of sequences from UniProt Knowledge and selected UniParc records, and [https://www.uniprot.org/help/uniref UniProt Archive], which contains most of the publicity available protein sequences in the world. It is a collaboration between the European Bioinformatics Institute, the SIB Swiss Institute of Bioinformatics and the Protein Information Resource. 
+
+====When and where was it published? Was it published?====
+*  Apweiler, R.; Bairoch, A.; Wu, C. H.; Barker, W. C.; Boeckmann, B.; Ferro, S.; Gasteiger, E.; Huang, H.; Lopez, R.; Magrane, M.; Martin, M. J.; Natale, D. A.; o’Donovan, C.; Redaschi, N.; Yeh, L. S. (2004). "UniProt: The Universal Protein knowledgebase". Nucleic Acids Research. 32 (90001): 115D–1119. doi:10.1093/nar/gkh131. PMC 308865. PMID 14681372. 
+* It was published in 2004 on the Nucleic Acids Research.
+====Is this annotation set updated regularly or is it a static source?====
+* Yes, the data release frequency is 4 weeks.
+====Where can I find this data? (link to the download web address or ftp site or publication where it can be found)====
+* Use https://www.uniprot.org/downloads to download complete data sets.
+* Use Download button after filter.
+====How is the data formatted and released? Does it exist in some sort of standard file format?====
+* The format of download data can be FASTA, Tab-separated, Excel, XML, Text, GFF, or List.
+====What identifiers are associated with these annotations?====
+: Annotation includes but is not limited to:
+:: Protein and gene names
+:: Function
+:: Enzyme-specific information such as catalytic activity, cofactors and catalytic residues
+:: Subcellular location
+:: Protein-protein interactions
+:: Pattern of expression
+:: Locations and roles of significant domains and sites
+:: Ion-, substrate- and cofactor-binding sites
+:: Protein variant forms produced by natural genetic variation, RNA editing, alternative splicing, proteolytic processing, and post-translational modification
+
+==Reference==
+1. https://www.uniprot.org/help/about
+2. https://www.uniprot.org/help/uniprotkb 
+3. https://www.uniprot.org/help/uniref
+4. https://www.uniprot.org/help/uniparc
+5. 
