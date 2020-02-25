@@ -11,3 +11,4 @@
 * [Week2 Preparation for quiz](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Week2)
 * [Assignment #1 Journal](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Assignment-%231)
 * [HW#1 UniProt](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/HW%231-UniProt)
+* [HW#2] (https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Homework2)
