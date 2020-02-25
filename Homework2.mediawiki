@@ -1,0 +1,36 @@
+* What is the top term returned in each data source?
+: Reac: Immune System
+:: ID: REAC:R-HSA-168256
+:: Padj: 2.818×10-74
+: WP: TYROBP Causal Network
+:: ID: WP:WP3945
+:: Padj: 2.103×10-20
+: GO:MF: signaling receptor activity
+:: ID: GO:0038023
+:: Padj: 1.402×10-23
+: GO:BP: immune response
+:: ID: GO:0006955
+:: Padj: 2.187×10-145
+: GO:CC: side of membrane
+:: ID: GO:0098552
+:: Padj: 1.374×10-33
+* How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+: (the number of T)
+: Immune System: 2146
+: TYROBP Causal Network: 61
+: signaling receptor activity: 1459
+: immune response: 2286
+: side of membrane: 594
+* How many genes from our query are found in the above genesets?
+: (the number of TunionQ)
+: Immune System: 217
+: TYROBP Causal Network: 27
+: signaling receptor activity: 105
+: immune response: 280
+: side of membrane: 78
+* Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+: Yes, the result becomes bigger.
+* Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+: immunoreactive based on the top term names
+* Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+: Unknown
