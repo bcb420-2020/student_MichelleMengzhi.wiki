@@ -1,0 +1,23 @@
+=Assignment 2 Journal=
+==Differential Gene Expression Analysis==
+===To do===
+*
+===Process===
+* Recap the data in Assign 1. Recount the number of missing genes, which is missed on the A1 report.
+: - Since the number of missing genes are 300 and the number of genes in the dataset after filter is 20575. The number of missing genes are less than 3% of the whole dataset. In addition, I randomly searched some IDs of the missing gene and they indeed have not been recorded in the Ensembl database. Therefore, I decided to delete them.
+<source lang="R">
+no_missing_gene_normalized_counts_annot <- normalized_counts_annot[-which(is.na(normalized_counts_annot$hgnc_symbol)),]
+nrow(no_missing_gene_normalized_counts_annot) # 20275
+</source>
+* Store the data into a table
+<source lang="R">
+write.table(no_missing_gene_normalized_counts_annot, 
+            "GSE75168_normalized_counts.txt", sep="\t", 
+            row.names = FALSE, col.names = TRUE)
+
+</source>
+* Load the data
+* Create the heatmap
+
+
+
