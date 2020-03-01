@@ -18,6 +18,70 @@ write.table(no_missing_gene_normalized_counts_annot,
 </source>
 * Load the data
 * Create the heatmap
+<source lang="R">
+ # After Chunk 3 which generate numerical matrix which is called heatmap_matrix
+
+if (!requireNamespace("ComplexHeatmap", quietly = TRUE))
+  BiocManager::install("ComplexHeatmap")
+if (!requireNamespace("circlize", quietly = TRUE))
+  BiocManager::install("circlize")
+library(ComplexHeatmap)
+library(circlize)
+
+if(min(heatmap_matrix) == 0){
+  heatmap_col = circlize::colorRamp2(c(0, max(heatmap_matrix)), c("white", "red"))
+} else {
+  heatmap_col = circlize::colorRamp2(c(min(heatmap_matrix), 0, max(heatmap_matrix)), c("blue", "white", "red"))
+}
+
+ # It turns out the code runs to the first chunk of the if condition
+ # which shows that there is at least one 0 in heatmap_matrix
+
+ # See which row of data has 0 
+heatmap_matrix[apply(heatmap_matrix, 1, function(row) any(row == 0)),]
+ # The number of rows containing 0 is
+nrow(heatmap_matrix[apply(heatmap_matrix, 1, function(row) any(row == 0)),]) # 4449
+ # The max vlaue of heatmap_matrix
+max(heatmap_matrix) # 12947.49
+ # Sort heatmap_matrix by each column
+head(heatmap_matrix[order(-heatmap_matrix$MCF10A_R1),])
+head(heatmap_matrix[order(-heatmap_matrix$MCF10A_R2),])
+head(heatmap_matrix[order(-heatmap_matrix$MCF7_R1),])
+head(heatmap_matrix[order(-heatmap_matrix$MCF7_R2),])
+head(heatmap_matrix[order(-heatmap_matrix$`MDA-MB-231_R1`),])
+ # It shows that the max is much too large than other data
+ # and there are around 4500 rows data containing 0
+ # The hgnc_symbol having the max value is:
+normalized_count_data[which(normalized_count_data$ensembl_gene_id == "ENSG00000202198"),2]
+ # The above code returns "". After checking the dataframe, it shows that there are lots of null string in hgnc_symbol which was not filtered by is.na previously. So the dataframe from A1 was amended again
+</source>
+So in A1
+<source lang="R">
+# delete missing gene
+no_missing_gene_normalized_counts_annot <- normalized_counts_annot[-which(is.na(normalized_counts_annot$hgnc_symbol)),]
+nonempty_normalized_counts_annot <- no_missing_gene_normalized_counts_annot[-which(no_missing_gene_normalized_counts_annot$hgnc_symbol == ""),]
+#store data into a txt
+write.table(nonempty_normalized_counts_annot, "GSE75168_normalized_counts.txt", sep="\t", row.names = FALSE, col.names = TRUE)
+</source>
+After this change, the dataset now becomes:
+<source lang = "R">
+ # The number of rows containing 0 is
+nrow(heatmap_matrix[apply(heatmap_matrix, 1, function(row) any(row == 0)),]) # 3270
+ # The max vlaue of heatmap_matrix
+max(heatmap_matrix) # 2848.763
+ # Sort heatmap_matrix by each column
+head(heatmap_matrix[order(-heatmap_matrix$MCF10A_R1),])
+ # first row: 2848.763	2308.8502	1817.8134	2.074067	2.084664	
+head(heatmap_matrix[order(-heatmap_matrix$MCF10A_R2),])
+ # first row: 813.8657	2630.682	291.5773	0.3041965	0.4409866	
+head(heatmap_matrix[order(-heatmap_matrix$MCF7_R1),])
+ # first row: 98.45224	63.79207	54.15507	2123.458	1847.493	
+head(heatmap_matrix[order(-heatmap_matrix$MCF7_R2),])
+ # first row: 214.52750	127.58414	225.55290	1257.742	2042.149	
+head(heatmap_matrix[order(-heatmap_matrix$`MDA-MB-231_R1`),])
+ # first row: 1539.803068	1225.773152	2615.752894	1087.5578187	
+</source>
+
 
 
 
