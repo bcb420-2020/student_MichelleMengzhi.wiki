@@ -82,6 +82,29 @@ head(heatmap_matrix[order(-heatmap_matrix$`MDA-MB-231_R1`),])
  # first row: 1539.803068	1225.773152	2615.752894	1087.5578187	
 </source>
 
+* Select model for the differential gene expression analysis for all genes in my dataset and correct it
+: - The threshold of p-value for over-representation and the adjust method are found in paper
+:: threshold for over-representation: 4.9*10^(-9)
+:: adjust method: bonferroni, which is considered to be overly stringent by many p-values are  mutltiplied by the number of comparisons
+: - The threshold of p-value here for linear models is 0.05.
+: - Quasi-likelihood linear modeling is estimated by the function glmQLFTest. See [https://bioinformatics-core-shared-training.github.io/cruk-bioinf-sschool/Day3/Supplementary-RNAseq-practical.pdf the instruction of how to use] by finding in keywords '''glmQLFTest'''
+
+* Create heatmap for visualization of the top hits accounting for cell line subtypes variability whose p-value < 0.05
+: - To make the graph even cleaner, p-value <0.01 is then used as the threshold.
+
+* Choose the model to do threshold over-representation analysis
+
+* Save threshold lists and non-threshold list to access.
+
+* drag them respectively on g:profiler
+
+* analysis
+
+
+
+
+
+
 
 
 
