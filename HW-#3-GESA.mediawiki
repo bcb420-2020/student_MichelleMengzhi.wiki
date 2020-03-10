@@ -1,0 +1,27 @@
+===Process===
+* Download [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb GESA]
+* Use [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank file] and [http://download.baderlab.org/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt baderlab geneset] to perform a GSEA preranked analysis.
+* Load two files in GESA
+* Run GESA Prerank (no_collapse, max size 200, min size 15, others in default)
+
+===Result and analysis ===
+====Explain the reasons for using each of the above parameters.====
+* We use max size 200 and min size 15 to eliminate the geneset which is less than 15 or longer than 200 to reduce the run time. Geneset permutation is used since we have less than 7 samples for all phenotypes according to [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html GESA user guide].
+====What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:====
+=====What is its pvalue, ES, NES and FDR associated with it.=====
+* For mesenchymal:
+::: P-value =
+::: ES = 
+::: NES = 
+::: FDR 
+* For immuno:
+::: P-value = 
+::: ES = 
+::: NES = 
+::: FDR 
+=====How many genes in its leading edge?=====
+* For mesenchymal:
+* For immuno:
+=====What is the top gene associated with this geneset.=====
+* For mesenchymal:
+* For immuno:
