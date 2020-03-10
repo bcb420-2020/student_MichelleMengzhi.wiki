@@ -1,5 +1,5 @@
 ===Process===
-* Download [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb GESA]
+* Download [https://www.gsea-msigdb.org/gsea/downloads.jsp#msigdb GSEA]
 * Use [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank file] and [http://download.baderlab.org/EM_Genesets/February_01_2020/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt baderlab geneset] to perform a GSEA preranked analysis.
 * Load two files in GESA
 * Run GESA Prerank (no_collapse, max size 200, min size 15, others in default)
