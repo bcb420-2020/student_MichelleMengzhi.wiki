@@ -13,3 +13,4 @@
 * [HW#1 UniProt](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/HW%231-UniProt)
 * [HW#2](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Homework2)
 * [Assignment #2 Journal](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Assignment-%232)
+* [HW#3 GESA](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/HW-%233-GESA)
