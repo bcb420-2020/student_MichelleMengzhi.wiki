@@ -11,3 +11,7 @@
 ::::: Max size: 200
 ::::: Min size: 15
 * Open index.html to access the result data
+===Visualize the Gene set Enrichment Analysis in Cytoscape===
+* Open cytoscape
+* Apps > Enrichment map > browse > select the folder generated from GSEA > FDR: 0.01 > build
+* Apps > AutoAnnotate > New Annotation set > Annotate entire network; layout network to prevent cluster overlap > Create Annotations  
