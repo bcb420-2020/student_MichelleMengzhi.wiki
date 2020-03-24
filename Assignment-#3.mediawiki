@@ -10,4 +10,4 @@
 ::::: -> Collapse: No_collapse
 ::::: Max size: 200
 ::::: Min size: 15
-* 
+* Open index.html to access the result data
