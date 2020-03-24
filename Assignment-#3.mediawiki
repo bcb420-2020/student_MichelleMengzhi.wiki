@@ -1,0 +1,13 @@
+=Assignment #3 Journal=
+==Process==
+===Non-thresholded Gene set Enrichment Analysis===
+* Simply change the '''ranked_genelist.txt''' tansfer to '''ranked_genelist.rnk''' as the rank file
+* Load '''ranked_genelist.rnk''' and '''Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt''' from HW #3 to GSEA program.  
+* Run GSEA Preranked 
+::::: -> Gene sets database: '''Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt'''
+::::: -> Number of permutations: 1000
+::::: -> Ranked list: ranked_genelist
+::::: -> Collapse: No_collapse
+::::: Max size: 200
+::::: Min size: 15
+* 
