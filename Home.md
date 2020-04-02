@@ -15,3 +15,4 @@
 * [Assignment #2 Journal](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Assignment-%232)
 * [HW#3 GSEA](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/HW-%233-GSEA)
 * [Assignment #3](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Assignment-%233)
+* [Paper reading](https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/Paper-summary)
