@@ -1,0 +1,30 @@
+==Paper 1==
+* [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3531084/ NCBI GEO: archive for functional genomics data sets—update]
+:: [http://www.ncbi.nlm.nih.gov/geo/ GEO] assemble data from international research community. 
+:: High-throughput sequences and microarrays included. 
+:: The most common study type is expression profiling by array. 
+:: GEO supports next-generation sequence technologies.
+
+==Paper 2==
+* [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4944384/ The Gene Expression Omnibus database]
+:: GEO is a database supported by NCBI at the national library of medicine which accepts raw and processed data with written descriptions of experimental design, sample attributes,and methodology for studies of high-throughput gene expression and genomics.
+:: GEO accepts data from DNA microarrays, protein or tissue arrays, high-throughput nucleic acid sequencing, SAGE, and RT-PCR. The majority of the data in GEO are indeed gene expression data, the applications have also expanded to include studies on genome methylation, genome binding/occupancy, protein profiling, chromosome conformation studies, and genome variation/copy number.
+
+==Paper 3==
+* [https://www.nature.com/articles/nmeth.3963 Impact of outdated gene annotations on pathway enrichment analysis]
+:: pathway enrichment analysis is the techinque for interpreting gene lists derived from high-throughput experiments. 
+:: It highly depends on gene annotation.
+
+==Paper 4==
+* [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6209231/ Comparison of normalization approaches for gene expression studies completed with high-throughput sequencing]
+:: Normalization of RNA-seq data helps to ensure accurate inferences and replication of findings.
+:: Widely used library size normalization methods are UQ, TMM, RLE; across sample normalization methidsa re SVA, RUV, OCA
+:: TMM is based on the hypothesis that most genes are not differentially expressed.If TMM is not close to 1, its value provides an estimate of the correction factor that must be applied to the library sizes.
+
+==Paper 5==
+* [https://www.nature.com/articles/nprot.2013.099 Count-based differential expression analysis of RNA sequencing data using R and Bioconductor]
+
+==Paper 6==
+* [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1239896/ Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles]
+:: used to interpret gene expression data.
+:: focus on gene sets, i.e. groups pf genes that share common biological pathways in common.
